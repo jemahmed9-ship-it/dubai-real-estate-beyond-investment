@@ -51,8 +51,9 @@ body{background:#222;display:flex;flex-direction:column;align-items:center;gap:4
 .swipe{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--bg);background:var(--lime);padding:8px 24px;border-radius:999px}
 
 .cover::before{display:none}
-.cover .photo{position:absolute;left:0;right:0;top:-200px;height:1080px;background:url(assets/cover-lime.jpg) center top/1080px auto no-repeat}
-.cover .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,var(--bg) 89%)}
+.cover .photo{position:absolute;inset:0 0 auto 0;height:1080px;background:url(assets/headshot.png) center 15%/cover}
+.cover .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,10,8,.25) 0%,rgba(6,10,8,0) 30%,rgba(6,10,8,.7) 70%,var(--bg) 100%)}
+.cover .lime{position:absolute;inset:0;background:radial-gradient(700px 500px at 50% 100%,rgba(198,244,50,.22),transparent 70%)}
 .cover .tag{position:absolute;top:96px;left:96px;padding:10px 26px;background:var(--coral);color:#fff;font-family:Brico;font-weight:800;font-size:28px;border-radius:999px;text-transform:uppercase}
 .cover .txt{position:absolute;left:40px;right:40px;bottom:200px;text-align:center}
 .cover .en{font-size:106px;white-space:nowrap;text-shadow:0 6px 30px rgba(0,0,0,.6)}
@@ -75,7 +76,7 @@ body{background:#222;display:flex;flex-direction:column;align-items:center;gap:4
 
 <!-- 1 COVER -->
 <section class="slide cover" id="s1">
-  <div class="photo"></div>
+  <div class="photo"></div><div class="lime"></div>
   <div class="tag">Dubai Off-Plan</div>
   <div class="txt">
     <div class="en">Why Buy <em>Off&#8209;Plan</em><br>in Dubai?</div>
