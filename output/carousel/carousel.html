@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<title>Why Off-Plan in Dubai — Carousel</title>
+<style>
+@font-face{font-family:Cairo;font-weight:400;src:url(assets/cairo-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Cairo;font-weight:700;src:url(assets/cairo-arabic-700-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Cairo;font-weight:800;src:url(assets/cairo-arabic-800-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Cairo;font-weight:400;src:url(assets/cairo-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Cairo;font-weight:700;src:url(assets/cairo-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Cairo;font-weight:800;src:url(assets/cairo-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Playfair;font-weight:600;src:url(assets/playfair-display-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Playfair;font-weight:700;src:url(assets/playfair-display-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Playfair;font-weight:600;font-style:italic;src:url(assets/playfair-display-latin-600-italic.woff2) format("woff2")}
+
+:root{--navy:#0b1730;--navy2:#13244a;--gold:#d4af6a;--gold2:#f1d9a6;--ink:#eef1f7;--muted:#a9b3c7}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#222;display:flex;flex-direction:column;align-items:center;gap:40px;padding:40px 0}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;color:var(--ink);font-family:Cairo,sans-serif;
+  background:radial-gradient(1200px 900px at 85% 0%,#1d3466 0%,transparent 60%),linear-gradient(160deg,var(--navy2),var(--navy) 60%,#070f22)}
+.slide::before{content:"";position:absolute;inset:0;opacity:.07;
+  background-image:repeating-linear-gradient(90deg,var(--gold) 0 2px,transparent 2px 120px)}
+.frame{position:absolute;inset:44px;border:2px solid rgba(212,175,106,.35);pointer-events:none}
+
+/* header */
+.top{position:absolute;top:90px;left:96px;right:96px;display:flex;justify-content:space-between;align-items:center;
+  font-family:Playfair;letter-spacing:.18em;font-size:24px;color:var(--gold);text-transform:uppercase}
+.num{font-family:Playfair;font-size:190px;font-weight:700;line-height:1;color:transparent;-webkit-text-stroke:2px rgba(212,175,106,.55)}
+
+/* content slide */
+.content{position:absolute;left:96px;right:96px;top:200px;bottom:200px;display:flex;flex-direction:column;justify-content:center}
+.icon{width:150px;height:150px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;margin-bottom:56px;
+  background:radial-gradient(circle,rgba(212,175,106,.18),transparent 70%)}
+.icon svg{width:76px;height:76px;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.en{font-family:Playfair;font-weight:700;font-size:92px;line-height:1.05;color:var(--gold2);letter-spacing:-.01em}
+.en em{font-style:italic;color:var(--gold)}
+.rule{width:120px;height:4px;background:var(--gold);margin:48px 0}
+.ar{direction:rtl;text-align:right;font-weight:800;font-size:60px;line-height:1.35;color:#fff}
+.arp{direction:rtl;text-align:right;font-weight:400;font-size:40px;line-height:1.75;color:var(--muted);margin-top:26px}
+.arp b{color:var(--gold2);font-weight:700}
+
+/* footer */
+.foot{position:absolute;bottom:90px;left:96px;right:96px;display:flex;justify-content:space-between;align-items:center;font-size:26px;color:var(--muted)}
+.foot .brand{font-family:Playfair;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.dots{display:flex;gap:12px}
+.dots i{width:12px;height:12px;border-radius:50%;background:rgba(212,175,106,.3)}
+.dots i.on{background:var(--gold);width:36px;border-radius:6px}
+.swipe{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--gold2)}
+
+/* cover */
+.cover .photo{position:absolute;inset:0 0 auto 0;height:1000px;background:url(assets/headshot.png) center 20%/cover}
+.cover .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,23,48,.15) 0%,rgba(11,23,48,0) 35%,rgba(11,23,48,.85) 78%,var(--navy) 100%)}
+.cover .tag{position:absolute;top:96px;left:96px;padding:12px 26px;border:2px solid var(--gold);color:var(--gold2);font-family:Playfair;letter-spacing:.2em;font-size:24px;text-transform:uppercase;background:rgba(11,23,48,.55)}
+.cover .txt{position:absolute;left:96px;right:96px;bottom:170px}
+.cover .en{font-size:112px}
+.cover .ar{font-size:66px;margin-top:30px}
+
+/* cta */
+.cta .photo{position:absolute;inset:0 0 auto 0;height:760px;background:url(assets/customer.png) 30% 40%/cover}
+.cta .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,23,48,0) 40%,rgba(11,23,48,.7) 75%,var(--navy) 100%)}
+.cta .txt{position:absolute;left:96px;right:96px;bottom:120px}
+.cta .name{font-family:Playfair;font-weight:700;font-size:96px;color:var(--gold2);line-height:1}
+.cta .role{font-family:Playfair;font-style:italic;font-size:36px;color:var(--gold);margin-top:14px}
+.cta .ar{font-size:52px;margin-top:44px}
+.cta .btns{display:flex;gap:20px;margin-top:40px;direction:rtl}
+.cta .btn{padding:20px 34px;border-radius:999px;font-size:32px;font-weight:700}
+.cta .btn.p{background:var(--gold);color:var(--navy)}
+.cta .btn.s{border:2px solid var(--gold);color:var(--gold2)}
+</style>
+</head>
+<body>
+
+<!-- 1 COVER -->
+<section class="slide cover" id="s1">
+  <div class="photo"></div>
+  <div class="tag">Dubai Off-Plan</div>
+  <div class="txt">
+    <div class="en">Why Buy <em style="white-space:nowrap">Off&#8209;Plan</em><br>in Dubai?</div>
+    <div class="ar">ليه تشتري عقار قيد الإنشاء في دبي؟</div>
+  </div>
+  <div class="foot"><span class="brand">Ahmed Gamal</span><span class="swipe">اسحب ←</span></div>
+</section>
+
+<!-- 2 PAYMENT PLANS -->
+<section class="slide" id="s2"><div class="frame"></div>
+  <div class="top"><span>Reason</span><span class="num">01</span></div>
+  <div class="content">
+    <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M7 13h3M7 17h3M14 13h3M14 17h3"/></svg></div>
+    <div class="en">Flexible<br><em>Payment Plans</em></div>
+    <div class="rule"></div>
+    <div class="ar">خطط سداد مرنة</div>
+    <div class="arp">ادفع مقدّم من <b><bdi dir="ltr">10%</bdi> إلى <bdi dir="ltr">20%</bdi></b> بس، والباقي أقساط على مدة الإنشاء. وفيه مطوّرين بيقدّموا <b>أقساط بعد الاستلام</b> كمان.</div>
+  </div>
+  <div class="foot"><span class="brand">Ahmed Gamal</span><span class="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span></div>
+</section>
+
+<!-- 3 LOWER ENTRY -->
+<section class="slide" id="s3"><div class="frame"></div>
+  <div class="top"><span>Reason</span><span class="num">02</span></div>
+  <div class="content">
+    <div class="icon"><svg viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div>
+    <div class="en">Lower<br><em>Entry Price</em></div>
+    <div class="rule"></div>
+    <div class="ar">سعر دخول أقل</div>
+    <div class="arp">أسعار الإطلاق في الغالب <b>أقل من العقار الجاهز</b> في نفس المنطقة، والمشترين الأوائل بياخدوا <b>أفضل الوحدات</b> وأفضل الإطلالات.</div>
+  </div>
+  <div class="foot"><span class="brand">Ahmed Gamal</span><span class="dots"><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span></div>
+</section>
+
+<!-- 4 CAPITAL GROWTH -->
+<section class="slide" id="s4"><div class="frame"></div>
+  <div class="top"><span>Reason</span><span class="num">03</span></div>
+  <div class="content">
+    <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M4 16l5-5 4 3 7-8"/><path d="M15 6h5v5"/></svg></div>
+    <div class="en">Capital<br><em>Growth Potential</em></div>
+    <div class="rule"></div>
+    <div class="ar">فرصة لنمو رأس المال</div>
+    <div class="arp">قيمة العقار ممكن <b>تزيد مع تقدّم الإنشاء</b> وتطوّر المنطقة، يعني فيه فرصة للربح قبل ما تستلم.</div>
+  </div>
+  <div class="foot"><span class="brand">Ahmed Gamal</span><span class="dots"><i></i><i></i><i class="on"></i><i></i><i></i><i></i></span></div>
+</section>
+
+<!-- 5 BRAND NEW -->
+<section class="slide" id="s5"><div class="frame"></div>
+  <div class="top"><span>Reason</span><span class="num">04</span></div>
+  <div class="content">
+    <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/><path d="M9 10h.01M15 10h.01"/></svg></div>
+    <div class="en">Brand-New,<br><em>Modern Home</em></div>
+    <div class="rule"></div>
+    <div class="ar">عقار جديد بالكامل</div>
+    <div class="arp">تصميم حديث ومرافق عصرية، و<b>ضمان من المطوّر</b>، ومصاريف صيانة أقل في السنين الأولى.</div>
+  </div>
+  <div class="foot"><span class="brand">Ahmed Gamal</span><span class="dots"><i></i><i></i><i></i><i class="on"></i><i></i><i></i></span></div>
+</section>
+
+<!-- 6 ESCROW -->
+<section class="slide" id="s6"><div class="frame"></div>
+  <div class="top"><span>Reason</span><span class="num">05</span></div>
+  <div class="content">
+    <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+    <div class="en">Your Money<br><em>Is Protected</em></div>
+    <div class="rule"></div>
+    <div class="ar">فلوسك في أمان</div>
+    <div class="arp">دفعاتك بتتحط في <b>حساب ضمان (Escrow)</b> خاص بالمشروع، تحت رقابة <b>دائرة الأراضي والأملاك في دبي</b>، والمطوّر بيصرف منه حسب نسبة الإنجاز.</div>
+  </div>
+  <div class="foot"><span class="brand">Ahmed Gamal</span><span class="dots"><i></i><i></i><i></i><i></i><i class="on"></i><i></i></span></div>
+</section>
+
+<!-- 7 GOLDEN VISA -->
+<section class="slide" id="s7"><div class="frame"></div>
+  <div class="top"><span>Reason</span><span class="num">06</span></div>
+  <div class="content">
+    <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.6-1.5 1.7-2 3-2s2.4.5 3 2M14 10h4M14 13h3"/></svg></div>
+    <div class="en">Golden Visa<br><em>&amp; Zero Tax</em></div>
+    <div class="rule"></div>
+    <div class="ar">إقامة ذهبية ومن غير ضرائب</div>
+    <div class="arp">عقار بقيمة <b>2 مليون درهم أو أكثر</b> ممكن يؤهلك <b>للإقامة الذهبية 10 سنين</b>. ومفيش ضريبة دخل على الإيجار ولا ضريبة عقارية سنوية.</div>
+  </div>
+  <div class="foot"><span class="brand">Ahmed Gamal</span><span class="dots"><i></i><i></i><i></i><i></i><i></i><i class="on"></i></span></div>
+</section>
+
+<!-- 8 CTA -->
+<section class="slide cta" id="s8">
+  <div class="photo"></div>
+  <div class="txt">
+    <div class="name">Ahmed Gamal</div>
+    <div class="role">Dubai Off-Plan Specialist</div>
+    <div class="ar">عايز تعرف أنسب مشروع قيد الإنشاء لميزانيتك؟</div>
+    <div class="btns"><span class="btn p">ابعتلي رسالة 📩</span><span class="btn s">احفظ البوست 🔖</span></div>
+  </div>
+</section>
+
+</body>
+</html>
